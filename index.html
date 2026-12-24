@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cam MacFarlane</title>
+<link rel="canonical" href="https://cammacfarlane.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2373b7a3'/%3E%3C/svg%3E">
+<style>
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/DMSans-Variable.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --ground: light-dark(#f4f2ed, #1f1a18);
+  --ink: light-dark(#2b2321, #ece7e1);
+  --patina: #73b7a3;
+  --copper: light-dark(#b96f55, #d99577);
+  --disc: clamp(168px, 30vmin, 296px);
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  padding: 32px 16px;
+  background: var(--ground);
+  color: var(--ink);
+}
+/* One green tray, with the thin edge of its copper underside showing. */
+.tray {
+  width: var(--disc);
+  margin-inline: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--patina);
+  box-shadow: 0 calc(var(--disc) / 56) 0 var(--copper);
+}
+h1 {
+  margin-top: 48px;
+  text-align: center;
+  font: 600 22px/28px "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+@media (min-width: 720px) {
+  h1 { font-size: 26px; line-height: 32px; }
+}
+</style>
+</head>
+<body>
+<main>
+<div class="tray"></div>
+<h1>Cam MacFarlane</h1>
+</main>
+</body>
+</html>
